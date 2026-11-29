@@ -39,6 +39,6 @@ jobs:
       # 只编译主源码供提取；格式、静态分析、测试与覆盖率由 ci.yml 负责。
       - name: build
         run: ./mvnw -B -DskipTests compile -Djacoco.skip=true
-      - uses: github/codeql-action/analyze@33d7b85da1a04171e211befe2c739303b9a4c066 # v4
+      - uses: github/codeql-action/analyze@915412ff23e8b7659517e607487dbeae018f2934 # v4
         with:
           category: /language:java-kotlin
